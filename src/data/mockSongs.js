@@ -1,0 +1,23 @@
+export const mockSongs = [
+  { id: '1', title: "Bohemian Rhapsody", artist: "Queen", album: "A Night at the Opera", duration: "5:55", genre: "Rock", year: 1975, coverColor: "#facc15" },
+  { id: '2', title: "Billie Jean", artist: "Michael Jackson", album: "Thriller", duration: "4:54", genre: "Pop", year: 1982, coverColor: "#dc2626" },
+  { id: '3', title: "Smells Like Teen Spirit", artist: "Nirvana", album: "Nevermind", duration: "5:01", genre: "Grunge", year: 1991, coverColor: "#3b82f6" },
+  { id: '4', title: "Sweet Child O' Mine", artist: "Guns N' Roses", album: "Appetite for Destruction", duration: "5:56", genre: "Hard Rock", year: 1987, coverColor: "#ea580c" },
+  { id: '5', title: "Hotel California", artist: "Eagles", album: "Hotel California", duration: "6:30", genre: "Classic Rock", year: 1976, coverColor: "#8b5cf6" },
+  { id: '6', title: "Shape of You", artist: "Ed Sheeran", album: "÷ (Divide)", duration: "3:53", genre: "Pop", year: 2017, coverColor: "#10b981" },
+  { id: '7', title: "Blinding Lights", artist: "The Weeknd", album: "After Hours", duration: "3:20", genre: "Synth-pop", year: 2019, coverColor: "#f43f5e" },
+  { id: '8', title: "Rolling in the Deep", artist: "Adele", album: "21", duration: "3:48", genre: "Soul", year: 2010, coverColor: "#e2e8f0" },
+  { id: '9', title: "Stairway to Heaven", artist: "Led Zeppelin", album: "Led Zeppelin IV", duration: "8:02", genre: "Rock", year: 1971, coverColor: "#64748b" },
+  { id: '10', title: "Imagine", artist: "John Lennon", album: "Imagine", duration: "3:03", genre: "Pop Rock", year: 1971, coverColor: "#ffffff" },
+  { id: '11', title: "Take On Me", artist: "a-ha", album: "Hunting High and Low", duration: "3:45", genre: "Synth-pop", year: 1985, coverColor: "#06b6d4" },
+  { id: '12', title: "Wonderwall", artist: "Oasis", album: "(What's the Story) Morning Glory?", duration: "4:18", genre: "Britpop", year: 1995, coverColor: "#eab308" },
+  { id: '13', title: "Lose Yourself", artist: "Eminem", album: "8 Mile", duration: "5:26", genre: "Hip Hop", year: 2002, coverColor: "#334155" },
+  { id: '14', title: "Hey Jude", artist: "The Beatles", album: "Hey Jude", duration: "7:11", genre: "Rock", year: 1968, coverColor: "#22c55e" },
+  { id: '15', title: "Creep", artist: "Radiohead", album: "Pablo Honey", duration: "3:58", genre: "Alternative Rock", year: 1992, coverColor: "#a855f7" },
+  { id: '16', title: "Don't Stop Believin'", artist: "Journey", album: "Escape", duration: "4:11", genre: "Rock", year: 1981, coverColor: "#ec4899" },
+  { id: '17', title: "Livin' on a Prayer", artist: "Bon Jovi", album: "Slippery When Wet", duration: "4:09", genre: "Glam Metal", year: 1986, coverColor: "#ef4444" },
+  { id: '18', title: "Numb", artist: "Linkin Park", album: "Meteora", duration: "3:07", genre: "Nu Metal", year: 2003, coverColor: "#71717a" },
+  { id: '19', title: "Hips Don't Lie", artist: "Shakira", album: "Oral Fixation, Vol. 2", duration: "3:38", genre: "Pop", year: 2006, coverColor: "#fb923c" },
+  { id: '20', title: "Levitating", artist: "Dua Lipa", album: "Future Nostalgia", duration: "3:23", genre: "Disco", year: 2020, coverColor: "#d946ef" },
+  { id: '21', title: "Thriller", artist: "Michael Jackson", album: "Thriller", duration: "5:57", genre: "Pop", year: 1982, coverColor: "#b91c1c" }
+];
